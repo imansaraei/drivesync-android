@@ -17,7 +17,7 @@ Coaching sessions, 1:1s, and meetings generate valuable insights and action item
 
 ## Local setup
 
-1. No API keys go in the build. Enter your Gemini API key (and an optional backup key) on the app's settings screen. The app keeps them in its private storage.
+1. No API keys go in the build. Enter your Gemini API key (and an optional backup key) on the app's settings screen. The app keeps them in its private storage. (`.env.example` only exists because the build's Secrets Gradle Plugin requires it; leave it in place.)
 2. Add an Android OAuth client in Google Cloud matching `applicationId` and your debug/release signing SHA-1 for Drive access.
 3. Note: `AudioSplitterTest` (`androidTest`) expects a sample `speech.m4a` test clip placed in `app/src/androidTest/assets/` locally (omitted from the public repo).
 4. Run unit tests: `./gradlew :app:testDebugUnitTest`
