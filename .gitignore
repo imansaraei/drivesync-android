@@ -1,0 +1,35 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+*.jks
+*.keystore
+keystore-credentials.txt
+/backup
+/VoiceNotes-debug.apk
+
+# Local-only: contains a live Google API key / machine-specific preview config
+firebase-applet-config.json
+/.claude/launch.json
+
+.projectmem/events.jsonl
+.projectmem/watch.pid
+.projectmem/watch.log
+.projectmem/structure.json
+
+# Wrangler (Cloudflare CLI) local state
+.wrangler/
